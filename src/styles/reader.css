@@ -1,0 +1,7 @@
+.reader-card{max-width:380px;margin:12vh auto;background:var(--paper);border:2px solid var(--ink);border-radius:20px;padding:28px;box-shadow:5px 5px 0 var(--pink);display:flex;flex-direction:column;gap:14px}
+.qr{width:180px;height:180px;align-self:center}
+.names-list{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 16px;list-style:none;padding:0;margin:0}
+.names-list li{font:600 28px var(--font-hand)}
+.entry-body{white-space:pre-wrap;font-size:17px;line-height:1.6;margin:0}
+.entry-doodle{width:100%;aspect-ratio:2/1;object-fit:contain;background:#fff;border:2px dashed #e88baa;border-radius:12px}
+.answers{display:flex;flex-direction:column;gap:12px;margin:0}.answers dd{margin:2px 0 0;white-space:pre-wrap}

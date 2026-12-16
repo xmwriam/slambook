@@ -1,0 +1,15 @@
+.field{display:flex;flex-direction:column;gap:6px}
+label,.label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--ink-soft)}
+input,textarea{font:inherit;font-size:15px;color:var(--ink);background:transparent;width:100%;box-sizing:border-box;outline:0;min-height:44px;padding:8px 2px;border:0;border-bottom:2px dashed #e88baa}
+textarea{border:2px dashed #e88baa;border-radius:12px;padding:10px;resize:none;background:rgba(255,255,255,.7)}
+input:focus,textarea:focus{border-color:var(--berry)}::placeholder{color:#9a5873}
+.input--md{height:84px}.input--lg{height:130px}.input--xl{height:190px}
+.pair{display:flex;gap:14px}.pair>.field{flex:1}
+.doodle{width:100%;height:auto;aspect-ratio:2/1;touch-action:none;background:#fff radial-gradient(#f4b6cb 1.2px,transparent 1.2px) 0 0/16px 16px;border:2px dashed #e88baa;border-radius:12px;cursor:crosshair}
+.pens{display:flex;gap:8px;align-items:center}.grow{flex:1}
+.pen{width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);padding:0;cursor:pointer}.pen--on{outline:3px solid var(--berry);outline-offset:2px}
+.chip{font:inherit;font-size:14px;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:999px;padding:6px 14px;min-height:44px;cursor:pointer}
+.btn{font:600 28px var(--font-hand);color:#fff;background:var(--berry);border:2px solid var(--ink);border-radius:999px;padding:6px 32px;min-height:48px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.actions{display:flex;align-items:center;gap:16px}
+.honeypot{position:absolute;left:-9999px}

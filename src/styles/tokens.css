@@ -1,0 +1,21 @@
+:root {
+  --paper: #fff6f8;
+  --page-bg: #fbe4ec;
+  --berry: #c2185b;
+  --ink: #5b1535;
+  --ink-soft: #8a2a55;
+  --pink: #f29bb9;
+  --pink-light: #f8b4cc;
+  --lilac: #cdb4e6;
+  --sky: #a9cfe8;
+  --butter: #f6e3a1;
+  --plum: #6b2a5c;
+  --font-display: 'Playfair Display', serif;
+  --font-hand: 'Caveat', cursive;
+  --font-body: 'DM Sans', sans-serif;
+}
+@keyframes float { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-9px) rotate(4deg); } }
+@keyframes twinkle { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.55; transform: scale(1.18) rotate(12deg); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+body {
+  min-height: 100vh; margin: 0; background: var(--page-bg); color: var(--ink); font-family: var(--font-body); }

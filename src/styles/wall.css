@@ -1,0 +1,10 @@
+.wall-grid{display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(4,112px);cursor:pointer}
+.signature{display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;text-align:center;overflow-wrap:anywhere;line-height:1;font:600 34px var(--font-hand);color:var(--ink);transform:rotate(var(--tilt,0deg))}
+.signature--draft{margin:6px;transform:none;background:#fbd3e1;border:2px solid var(--ink);border-radius:16px;box-shadow:3px 3px 0 var(--pink);cursor:default}
+.signature--draft input{font:600 32px var(--font-hand);text-align:center;width:80%;border:0;border-bottom:2px dashed var(--berry)}
+.wall-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.skip{display:flex;align-items:center;gap:8px;min-height:44px;margin-right:auto;text-transform:none;letter-spacing:0;font-weight:400;font-size:13px}
+.skip input{width:18px;min-height:18px;padding:0}
+.btn--small{font-size:26px;padding:4px 24px;border-radius:14px}
+.wall-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto}
+.chip:disabled{opacity:.45;cursor:not-allowed}

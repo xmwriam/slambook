@@ -1,0 +1,5 @@
+project_id = "farewell-slambook"
+
+[functions.submit-entry]
+verify_jwt = true
+entrypoint = "./functions/submit-entry/index.js"
